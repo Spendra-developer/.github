@@ -11,7 +11,7 @@
 <br>
 
 <h3 align="center">One place to see, cut and prove your cloud savings</h3>
-<p align="center">Connect your accounts once with read-only access. Spendra shows where the money goes,<br>what is being wasted, and how to fix it.</p>
+<p align="center">Connect your accounts once with read-only access. Spendra shows where the money goes, what is being wasted, and how to fix it.</p>
 
 <p align="center">
   <img src="./features-v2.svg" alt="Command Deck: spend across AWS, Google Cloud and Azure. Cost Savings: waste ranked by impact, with a Jira ticket in one click. Kubernetes: cost by namespace and workload. AI and GPU spend: AI costs and usage spikes. Architecture map: every service and how they connect. Argus: root cause from logs, metrics and code." width="100%">
