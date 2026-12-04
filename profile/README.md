@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://spendra.in"><img src="./banner.svg?v=3" alt="Spendra: find and fix cloud and AI waste" width="100%"></a>
+  <a href="https://spendra.in"><img src="./banner.svg" alt="Spendra: find and fix cloud and AI waste" width="100%"></a>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 <p align="center">Connect your accounts once with read-only access. Spendra shows where the money goes,<br>what is being wasted, and how to fix it.</p>
 
 <p align="center">
-  <img src="./features.svg?v=3" alt="Command Deck: spend across AWS, Google Cloud and Azure. Cost Savings: waste ranked by impact, with a Jira ticket in one click. Kubernetes: cost by namespace and workload. AI and GPU spend: AI costs and usage spikes. Architecture map: every service and how they connect. Argus: root cause from logs, metrics and code." width="100%">
+  <img src="./features-v2.svg" alt="Command Deck: spend across AWS, Google Cloud and Azure. Cost Savings: waste ranked by impact, with a Jira ticket in one click. Kubernetes: cost by namespace and workload. AI and GPU spend: AI costs and usage spikes. Architecture map: every service and how they connect. Argus: root cause from logs, metrics and code." width="100%">
 </p>
 
 <br>
@@ -22,7 +22,7 @@
 <h3 align="center">How it works</h3>
 
 <p align="center">
-  <img src="./how-it-works.svg?v=3" alt="1. Connect with read-only access. 2. Scan every account and rank what you can save. 3. Fix and verify: a rescan confirms the saving." width="100%">
+  <img src="./how-it-works.svg" alt="1. Connect with read-only access. 2. Scan every account and rank what you can save. 3. Fix and verify: a rescan confirms the saving." width="100%">
 </p>
 
 <br>
@@ -30,7 +30,7 @@
 <h3 align="center">Built to be trusted</h3>
 
 <p align="center">
-  <img src="./trust.svg?v=3" alt="Read-only access, credentials encrypted at rest, savings verified by a later scan." width="100%">
+  <img src="./trust.svg" alt="Read-only access, credentials encrypted at rest, savings verified by a later scan." width="100%">
 </p>
 
 <br>
