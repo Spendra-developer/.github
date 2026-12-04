@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1020" width="1200" height="1020">
+<style>
+.sans{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif} .mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.t{fill:#fff;font-weight:700;letter-spacing:-0.4px} .d{fill:#8B95A1} .tag{fill:#34D399;letter-spacing:1.5px;font-weight:600}
+
+.draw{stroke-dasharray:700;stroke-dashoffset:700;animation:draw 6s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:700}45%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:-700}}
+.row{opacity:0;animation:rowin 8s ease-out infinite}.r1{animation-delay:.4s}.r2{animation-delay:.8s}
+@keyframes rowin{0%{opacity:0;transform:translateX(-12px)}10%,88%{opacity:1;transform:none}100%{opacity:0}}
+.jira{opacity:0;animation:pop 8s ease-out infinite}
+@keyframes pop{0%,30%{opacity:0}38%,88%{opacity:1}100%{opacity:0}}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow 7s ease-out infinite}.b1{animation-delay:.2s}.b2{animation-delay:.4s}.b3{animation-delay:.6s}
+@keyframes grow{0%{transform:scaleX(0)}25%,85%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.8);opacity:0}}
+.flag{animation:flag 6s infinite}@keyframes flag{0%,40%{opacity:0}50%,95%{opacity:1}100%{opacity:0}}
+.scroll{animation:scroll 9s linear infinite}@keyframes scroll{0%{transform:translateY(0)}100%{transform:translateY(-132px)}}
+.found{animation:found 9s infinite}@keyframes found{0%,30%{opacity:0}38%,92%{opacity:1}100%{opacity:0}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="1020" rx="24" fill="#05080a"/>
+<g transform="translate(16 16)">
+<rect width="576" height="310" rx="20" fill="#0B1014" stroke="#fff" stroke-opacity="0.08"/>
+<text x="32" y="48" class="mono tag" font-size="13">01 · COMMAND DECK</text>
+<text x="32" y="88" class="sans t" font-size="28">Your whole bill, one view</text>
+<text x="32" y="124" class="sans d" font-size="18">Spend across AWS, Google Cloud and Azure,</text><text x="32" y="150" class="sans d" font-size="18">with forecasts and anomalies.</text>
+<g transform="translate(32 160)">
+<line x1="0" y1="118" x2="516" y2="118" stroke="#fff" stroke-opacity="0.08"/>
+<path d="M0 96 C40 90 70 70 110 74 S180 92 220 80 S300 40 340 46 S420 70 460 52 S500 34 516 30 L516 118 L0 118 Z" fill="#10B981" fill-opacity="0.08"/>
+<path class="draw" d="M0 96 C40 90 70 70 110 74 S180 92 220 80 S300 40 340 46 S420 70 460 52 S500 34 516 30" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round"/>
+<g class="sans" font-size="13">
+ <rect x="0" y="0" width="92" height="26" rx="13" fill="#fff" fill-opacity="0.06"/><text x="16" y="18" fill="#C9D1D9">AWS</text><circle cx="72" cy="13" r="4" fill="#F59E0B"/>
+ <rect x="102" y="0" width="92" height="26" rx="13" fill="#fff" fill-opacity="0.06"/><text x="118" y="18" fill="#C9D1D9">GCP</text><circle cx="174" cy="13" r="4" fill="#60A5FA"/>
+ <rect x="204" y="0" width="100" height="26" rx="13" fill="#fff" fill-opacity="0.06"/><text x="220" y="18" fill="#C9D1D9">Azure</text><circle cx="284" cy="13" r="4" fill="#38BDF8"/>
+</g></g>
+</g><g transform="translate(608 16)">
+<rect width="576" height="310" rx="20" fill="#0B1014" stroke="#fff" stroke-opacity="0.08"/>
+<text x="32" y="48" class="mono tag" font-size="13">02 · COST SAVINGS</text>
+<text x="32" y="88" class="sans t" font-size="28">Waste, ranked by impact</text>
+<text x="32" y="124" class="sans d" font-size="18">Idle, unattached and oversized resources,</text><text x="32" y="150" class="sans d" font-size="18">with a Jira ticket in one click.</text>
+<g transform="translate(32 160)"><g class="row r0"><rect x="0" y="0" width="516" height="34" rx="10" fill="#fff" fill-opacity="0.04"/>
+<circle cx="18" cy="17" r="4" fill="#10B981"/><text x="34" y="22" class="sans" font-size="15" fill="#E6EDF3">Idle EC2 instance</text><g class="jira"><rect x="300" y="6" width="86" height="22" rx="11" fill="#0052CC" fill-opacity="0.25"/><text x="314" y="21" class="mono" font-size="12" fill="#93C5FD">FIN-142</text></g>
+<text x="500" y="22" text-anchor="end" class="sans" font-size="15" font-weight="700" fill="#34D399">$1,480/mo</text></g><g class="row r1"><rect x="0" y="40" width="516" height="34" rx="10" fill="#fff" fill-opacity="0.04"/>
+<circle cx="18" cy="57" r="4" fill="#10B981"/><text x="34" y="62" class="sans" font-size="15" fill="#E6EDF3">Oversized Cloud SQL</text>
+<text x="500" y="62" text-anchor="end" class="sans" font-size="15" font-weight="700" fill="#34D399">$620/mo</text></g><g class="row r2"><rect x="0" y="80" width="516" height="34" rx="10" fill="#fff" fill-opacity="0.04"/>
+<circle cx="18" cy="97" r="4" fill="#10B981"/><text x="34" y="102" class="sans" font-size="15" fill="#E6EDF3">Unattached disk</text>
+<text x="500" y="102" text-anchor="end" class="sans" font-size="15" font-weight="700" fill="#34D399">$340/mo</text></g></g>
+</g><g transform="translate(16 354)">
+<rect width="576" height="310" rx="20" fill="#0B1014" stroke="#fff" stroke-opacity="0.08"/>
+<text x="32" y="48" class="mono tag" font-size="13">03 · KUBERNETES</text>
+<text x="32" y="88" class="sans t" font-size="28">Cost in every cluster</text>
+<text x="32" y="124" class="sans d" font-size="18">Cost by namespace and workload,</text><text x="32" y="150" class="sans d" font-size="18">and the idle capacity you pay for.</text>
+<g transform="translate(32 160)"><text x="0" y="14" class="mono" font-size="13" fill="#C9D1D9">payments</text>
+<g class="bar b0"><rect x="130" y="3" width="250" height="14" rx="4" fill="#10B981"/><rect x="383" y="3" width="90" height="14" rx="4" fill="#fff" fill-opacity="0.12"/></g><text x="0" y="44" class="mono" font-size="13" fill="#C9D1D9">checkout</text>
+<g class="bar b1"><rect x="130" y="33" width="190" height="14" rx="4" fill="#10B981"/><rect x="323" y="33" width="140" height="14" rx="4" fill="#fff" fill-opacity="0.12"/></g><text x="0" y="74" class="mono" font-size="13" fill="#C9D1D9">data-pipeline</text>
+<g class="bar b2"><rect x="130" y="63" width="150" height="14" rx="4" fill="#10B981"/><rect x="283" y="63" width="190" height="14" rx="4" fill="#fff" fill-opacity="0.12"/></g><text x="0" y="104" class="mono" font-size="13" fill="#C9D1D9">monitoring</text>
+<g class="bar b3"><rect x="130" y="93" width="120" height="14" rx="4" fill="#10B981"/><rect x="253" y="93" width="60" height="14" rx="4" fill="#fff" fill-opacity="0.12"/></g></g>
+</g><g transform="translate(608 354)">
+<rect width="576" height="310" rx="20" fill="#0B1014" stroke="#fff" stroke-opacity="0.08"/>
+<text x="32" y="48" class="mono tag" font-size="13">04 · AI &amp; GPU SPEND</text>
+<text x="32" y="88" class="sans t" font-size="28">AI costs, watched</text>
+<text x="32" y="124" class="sans d" font-size="18">What your AI providers and GPUs cost,</text><text x="32" y="150" class="sans d" font-size="18">and where usage spikes.</text>
+<g transform="translate(32 160)">
+<line x1="0" y1="118" x2="516" y2="118" stroke="#fff" stroke-opacity="0.08"/>
+<path d="M0 92 L40 88 L80 90 L120 84 L160 86 L200 80 L240 82 L280 78 L300 30 L320 76 L360 80 L400 74 L440 78 L480 72 L516 74" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="300" cy="30" r="14" fill="#F59E0B" fill-opacity="0.15" class="pulse"/>
+<circle cx="300" cy="30" r="5" fill="#F59E0B"/>
+<g class="flag"><rect x="318" y="2" width="132" height="26" rx="13" fill="#F59E0B" fill-opacity="0.15"/><text x="332" y="20" class="sans" font-size="13" font-weight="600" fill="#FBBF24">Token spike flagged</text></g>
+<circle r="5" fill="#10B981"><animateMotion dur="6s" repeatCount="indefinite" path="M0 92 L40 88 L80 90 L120 84 L160 86 L200 80 L240 82 L280 78 L300 30 L320 76 L360 80 L400 74 L440 78 L480 72 L516 74"/></circle></g>
+</g><g transform="translate(16 692)">
+<rect width="576" height="310" rx="20" fill="#0B1014" stroke="#fff" stroke-opacity="0.08"/>
+<text x="32" y="48" class="mono tag" font-size="13">05 · ARCHITECTURE MAP</text>
+<text x="32" y="88" class="sans t" font-size="28">See how it all connects</text>
+<text x="32" y="124" class="sans d" font-size="18">Every service in your account</text><text x="32" y="150" class="sans d" font-size="18">and how they talk, drawn for you.</text>
+<g transform="translate(32 160)"><path id="e0" d="M58 18 L258 18" stroke="#fff" stroke-opacity="0.15" stroke-width="2"/><path id="e1" d="M258 18 L458 18" stroke="#fff" stroke-opacity="0.15" stroke-width="2"/><path id="e2" d="M58 18 L158 98" stroke="#fff" stroke-opacity="0.15" stroke-width="2"/><path id="e3" d="M458 18 L388 98" stroke="#fff" stroke-opacity="0.15" stroke-width="2"/><path id="e4" d="M458 18 L158 98" stroke="#fff" stroke-opacity="0.15" stroke-width="2"/><circle r="4" fill="#34D399"><animateMotion dur="2.2s" repeatCount="indefinite" path="M58 18 L258 18"/></circle><circle r="4" fill="#34D399"><animateMotion dur="2.6s" repeatCount="indefinite" path="M258 18 L458 18"/></circle><circle r="4" fill="#34D399"><animateMotion dur="3.0s" repeatCount="indefinite" path="M58 18 L158 98"/></circle><circle r="4" fill="#34D399"><animateMotion dur="3.4000000000000004s" repeatCount="indefinite" path="M458 18 L388 98"/></circle><circle r="4" fill="#34D399"><animateMotion dur="3.8000000000000003s" repeatCount="indefinite" path="M458 18 L158 98"/></circle><rect x="0" y="0" width="116" height="36" rx="10" fill="#0B1014" stroke="#10B981" stroke-opacity="0.5"/><text x="58" y="23" text-anchor="middle" class="sans" font-size="14" fill="#E6EDF3">API</text><rect x="200" y="0" width="116" height="36" rx="10" fill="#0B1014" stroke="#10B981" stroke-opacity="0.5"/><text x="258" y="23" text-anchor="middle" class="sans" font-size="14" fill="#E6EDF3">Queue</text><rect x="400" y="0" width="116" height="36" rx="10" fill="#0B1014" stroke="#10B981" stroke-opacity="0.5"/><text x="458" y="23" text-anchor="middle" class="sans" font-size="14" fill="#E6EDF3">Worker</text><rect x="100" y="80" width="116" height="36" rx="10" fill="#0B1014" stroke="#10B981" stroke-opacity="0.5"/><text x="158" y="103" text-anchor="middle" class="sans" font-size="14" fill="#E6EDF3">Database</text><rect x="330" y="80" width="116" height="36" rx="10" fill="#0B1014" stroke="#10B981" stroke-opacity="0.5"/><text x="388" y="103" text-anchor="middle" class="sans" font-size="14" fill="#E6EDF3">Storage</text></g>
+</g><g transform="translate(608 692)">
+<rect width="576" height="310" rx="20" fill="#0B1014" stroke="#fff" stroke-opacity="0.08"/>
+<text x="32" y="48" class="mono tag" font-size="13">06 · ARGUS</text>
+<text x="32" y="88" class="sans t" font-size="28">Root cause in minutes</text>
+<text x="32" y="124" class="sans d" font-size="18">Reads your logs, metrics and code</text><text x="32" y="150" class="sans d" font-size="18">to find why an incident happened.</text>
+<g transform="translate(32 160)"><defs><clipPath id="lc"><rect x="0" y="0" width="516" height="120"/></clipPath></defs>
+<g clip-path="url(#lc)"><g class="scroll"><text x="0" y="14" class="mono" font-size="13" xml:space="preserve" fill="#8B95A1">14:01:58  INFO  checkout  request served 200</text><text x="0" y="36" class="mono" font-size="13" xml:space="preserve" fill="#8B95A1">14:02:03  INFO  payments  charge ok</text><text x="0" y="58" class="mono" font-size="13" xml:space="preserve" fill="#F87171">14:02:07  ERROR payments  db pool full</text><text x="0" y="80" class="mono" font-size="13" xml:space="preserve" fill="#FBBF24">14:02:09  WARN  checkout  retry 2/3</text><text x="0" y="102" class="mono" font-size="13" xml:space="preserve" fill="#8B95A1">14:02:12  INFO  worker    job 8812 done</text><text x="0" y="124" class="mono" font-size="13" xml:space="preserve" fill="#8B95A1">14:02:15  INFO  checkout  request served 200</text><text x="0" y="146" class="mono" font-size="13" xml:space="preserve" fill="#8B95A1">14:01:58  INFO  checkout  request served 200</text><text x="0" y="168" class="mono" font-size="13" xml:space="preserve" fill="#8B95A1">14:02:03  INFO  payments  charge ok</text><text x="0" y="190" class="mono" font-size="13" xml:space="preserve" fill="#F87171">14:02:07  ERROR payments  db pool full</text><text x="0" y="212" class="mono" font-size="13" xml:space="preserve" fill="#FBBF24">14:02:09  WARN  checkout  retry 2/3</text><text x="0" y="234" class="mono" font-size="13" xml:space="preserve" fill="#8B95A1">14:02:12  INFO  worker    job 8812 done</text><text x="0" y="256" class="mono" font-size="13" xml:space="preserve" fill="#8B95A1">14:02:15  INFO  checkout  request served 200</text></g></g>
+<g class="found"><rect x="330" y="84" width="186" height="32" rx="16" fill="#0B1014"/><rect x="330" y="84" width="186" height="32" rx="16" fill="#10B981" fill-opacity="0.18" stroke="#10B981" stroke-opacity="0.5"/>
+<circle cx="350" cy="100" r="5" fill="#10B981"/><text x="364" y="105" class="sans" font-size="14" font-weight="600" fill="#34D399">Root cause found</text></g></g>
+</g></svg>

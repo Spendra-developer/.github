@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+<style>
+.sans{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif} .mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.t{fill:#fff;font-weight:700;letter-spacing:-0.4px} .d{fill:#8B95A1} .tag{fill:#34D399;letter-spacing:1.5px;font-weight:600}
+
+.prog{stroke-dasharray:820;stroke-dashoffset:820;animation:prog 6s ease-in-out infinite}
+@keyframes prog{0%{stroke-dashoffset:820}70%,95%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+.dot{animation:lit 6s infinite;fill:#0B1014}.s2{animation-delay:1.4s}.s3{animation-delay:2.8s}
+@keyframes lit{0%,8%{fill:#0B1014}15%,95%{fill:#10B981}100%{fill:#0B1014}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="300" rx="24" fill="#05080a"/>
+<line x1="190" y1="70" x2="1010" y2="70" stroke="#fff" stroke-opacity="0.1" stroke-width="3"/><line class="prog" x1="190" y1="70" x2="1010" y2="70" stroke="#10B981" stroke-width="3" stroke-linecap="round"/><circle cx="190" cy="70" r="26" class="dot s1" stroke="#10B981" stroke-width="2"/><text x="190" y="77" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#fff">1</text><text x="190" y="146" text-anchor="middle" class="sans t" font-size="26">Connect</text><text x="190" y="184" text-anchor="middle" class="sans d" font-size="18">Read-only access to your cloud</text><text x="190" y="210" text-anchor="middle" class="sans d" font-size="18">accounts and billing data.</text><circle cx="600" cy="70" r="26" class="dot s2" stroke="#10B981" stroke-width="2"/><text x="600" y="77" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#fff">2</text><text x="600" y="146" text-anchor="middle" class="sans t" font-size="26">Scan</text><text x="600" y="184" text-anchor="middle" class="sans d" font-size="18">Spendra checks every account</text><text x="600" y="210" text-anchor="middle" class="sans d" font-size="18">and ranks what you can save.</text><circle cx="1010" cy="70" r="26" class="dot s3" stroke="#10B981" stroke-width="2"/><text x="1010" y="77" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#fff">3</text><text x="1010" y="146" text-anchor="middle" class="sans t" font-size="26">Fix and verify</text><text x="1010" y="184" text-anchor="middle" class="sans d" font-size="18">Raise a ticket, make the change.</text><text x="1010" y="210" text-anchor="middle" class="sans d" font-size="18">A rescan confirms the saving.</text></svg>
